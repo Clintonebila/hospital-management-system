@@ -1,4 +1,4 @@
-# [hospital-management-system]
+# hospital-management-system
 
 MLU-SEN 309 project: Open software Engineering-Semester project
 
