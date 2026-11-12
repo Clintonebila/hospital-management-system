@@ -8,3 +8,4 @@
 
 -DVCS and CVCS: Understanding them helps developers choose better tools for teamwork, collab
 
+-I learnt the difference between Distributed Version Control Systems (DVCS) and Centralized Version Control Systems (CVCS), including how Git supports collaboration among developers.
