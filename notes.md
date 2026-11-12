@@ -6,3 +6,5 @@
 
 - Git stages: They help developers track changes, organize their work and save different versions of their projects.
 
+-DVCS and CVCS: Understanding them helps developers choose better tools for teamwork, collab
+
