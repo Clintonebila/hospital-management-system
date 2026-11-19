@@ -17,3 +17,9 @@ EGBERIBINE CLINTON EBILA-MlU/SWE/2024/2002
 ## Course
 
 MLU-SEN 309, Margaret lawrence university, first semester/2026/2027
+
+## Contact
+
+Email: egberibine.clinton2024@mlugalilee.edu.ng
+
+
